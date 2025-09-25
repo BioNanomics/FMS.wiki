@@ -22,9 +22,11 @@ This wiki contains information on operating and troubleshooting the FMS @ The RE
 * Need to ask ross how to do this
 
 ### Running the FMS in Practice
+* Adding teams to FMS Schedule
 * Setting up Match
 
 ### Running the FMS for Event
+* Adding teams to FMS Schedule
 * Setting up & Exporting Match schedules
 
 ### Troubleshooting
