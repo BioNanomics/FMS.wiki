@@ -16,7 +16,7 @@ This wiki contains information on operating and troubleshooting the FMS @ The RE
 * FMS Table Hardware
 
 ### Software Startup 
-* Cheesy Arena
+* [Cheesy Arena](https://github.com/BioNanomics/FMS/wiki/Cheesy-Arena-Startup)
 
 ### Programming a robot to the FMS
 * Need to ask ross how to do this
@@ -32,6 +32,7 @@ This wiki contains information on operating and troubleshooting the FMS @ The RE
 * Smart IO Cabinet
 * FMS Table Equipment
 * Individual Drivers Station
+* Cheesy Arena
 
 ### Updating FMS
 * Updating Cheesy Arena
