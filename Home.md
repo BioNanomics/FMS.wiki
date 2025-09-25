@@ -5,7 +5,7 @@ This wiki contains information on operating and troubleshooting the FMS @ The RE
 ### FMS Basics
 * Station Control Cabinet (SCC)
 * Smart IO Cabinets
-* Scoring Switch
+* [Scoring Switch](https://github.com/BioNanomics/FMS/wiki/Score-Switch)
 * [FMS Server](https://github.com/BioNanomics/FMS/wiki/FMS-Server)
 * [Field Network](https://github.com/BioNanomics/FMS/wiki/Field-Network)
 * Reading the light stack
