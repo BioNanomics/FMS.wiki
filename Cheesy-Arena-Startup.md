@@ -1,5 +1,5 @@
 ### Cheesy Arena Server
-* Open the Cheesy Arena App on the task bar (Should be titled "Cheesy Arena *YEAR*)
+* Open the Cheesy Arena App on the task bar (Should be titled "Cheesy Arena *YEAR*")
 <img width="682" height="47" alt="Cheesy arena server Startup" src="https://github.com/user-attachments/assets/9e8080d3-c4d9-4036-aec8-089234df67e8" />
 
 ### Cheesy Arena web interface
